@@ -1,0 +1,18 @@
+{
+  "name": "authlib",
+  "version": "1.0.0",
+  "title": "مكتبة authlib للغة APL",
+  "description": "OAuth وOpenID. كلمات عربية للغة APL تلف حزمة authlib.",
+  "entry": "authlib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "authlib"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "authlib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-authlib"
+}
