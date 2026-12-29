@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة authlib للغة APL
 
 OAuth وOpenID. كلمات عربية للغة APL تلف حزمة Python الحقيقية `authlib`.
